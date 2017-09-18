@@ -2,9 +2,9 @@
 
 ## Functional Component Hierarchy
 
-*`Root`
--`App`
-+`NavBar`
+* `Root`
+- `App`
++ `NavBar`
 `MainPage`
 `Footer`
 
